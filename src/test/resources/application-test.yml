@@ -1,0 +1,11 @@
+logging:
+  level:
+    # JdbcTemplate가 실행하는 SQL
+    org.springframework.jdbc.core: DEBUG
+    # 바인딩 값까지 보고 싶으면 TRACE (매 파라미터 타입/값 출력)
+    org.springframework.jdbc.core.StatementCreatorUtils: TRACE
+    # DataSource/트랜잭션/초기화 유용 로그
+    org.springframework.jdbc.datasource: DEBUG
+    # @Sql 실행 로그(ddl.sql 등)
+    org.springframework.test.context.jdbc: DEBUG
+    org.springframework.jdbc.datasource.init.ScriptUtils: DEBUG
